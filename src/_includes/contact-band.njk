@@ -1,0 +1,14 @@
+{%- set b = site.business -%}
+<section class="contact-band" aria-labelledby="contact-band-title">
+  <div class="wrap contact-band-grid">
+    <div>
+      <h2 id="contact-band-title">{{ site.contact.title }}</h2>
+      <p class="lead">{{ site.contact.intro | md | safe }}</p>
+    </div>
+    <ul class="contact-list">
+      <li><a href="{{ b.phone | tel }}"><span class="tile-icon">{% icon "phone" %}</span><span><strong>Call</strong>{{ b.phone }}</span></a></li>
+      <li><a href="mailto:{{ b.email }}"><span class="tile-icon">{% icon "mail" %}</span><span><strong>Email</strong>{{ b.email }}</span></a></li>
+      <li><a href="{{ b | mapLink }}"><span class="tile-icon">{% icon "pin" %}</span><span><strong>Visit</strong>{{ b.street }}, {{ b.city }}, {{ b.state }} {{ b.zip }}</span></a></li>
+    </ul>
+  </div>
+</section>

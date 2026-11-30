@@ -1,0 +1,42 @@
+---
+layout: base.njk
+permalink: /about-rolfing/
+title: About Rolfing
+description: What Rolfing Structural Integration is, what a session is like, and what people have experienced after it.
+---
+{%- set a = site.aboutRolfing -%}
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="eyebrow">Rolfing Structural Integration</p>
+    <h1>{{ a.title }}</h1>
+    <p class="lead">{{ a.lead | md | safe }}</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow prose">
+    {%- for p in a.paragraphs %}
+    <p>{{ p | md | safe }}</p>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="experienced-title">
+  <div class="wrap narrow">
+    <h2 id="experienced-title" class="section-title">{{ a.benefitsTitle }}</h2>
+    <ul class="leaf-list">
+      {%- for item in a.benefits %}
+      <li>{% icon "leaf" %}<span>{{ item | md | safe }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow next-links">
+    <a class="next-card" href="/ten-series/"><span class="eyebrow">Next</span><span class="next-title">How the Ten-Series works</span>{% icon "arrow" %}</a>
+    <a class="next-card" href="/faq/"><span class="eyebrow">Questions</span><span class="next-title">Does it hurt? What should I wear?</span>{% icon "arrow" %}</a>
+  </div>
+</section>
+
+{% include "contact-band.njk" %}

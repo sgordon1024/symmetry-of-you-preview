@@ -1,0 +1,97 @@
+---
+layout: base.njk
+---
+{%- set b = site.business -%}
+{%- set h = site.home -%}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">{{ h.eyebrow }}</p>
+      <h1>{{ h.headline | keepTogether | safe }}</h1>
+      <p class="lead">{{ h.intro | md | safe }}</p>
+      <div class="actions">
+        <a class="btn" href="{{ b.phone | tel }}">{% icon "phone" %}<span>Call {{ b.phone }}</span></a>
+        <a class="btn ghost" href="mailto:{{ b.email }}">{% icon "mail" %}<span>Email Phoenix</span></a>
+      </div>
+      <p class="hero-where">{% icon "pin" %}<span>{{ b.street }}, {{ b.city }}, Alaska</span></p>
+    </div>
+    <figure class="hero-photo arch">
+      <img src="{{ site.photos.hero }}" alt="{{ site.photos.heroAlt }}" width="2000" height="1334" fetchpriority="high">
+      <figcaption class="credit">{{ site.photos.heroCredit }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="benefits-title">
+  <div class="wrap">
+    <h2 id="benefits-title" class="section-title">{{ h.benefitsTitle }}</h2>
+    <ul class="tiles">
+      {%- for t in h.benefits %}
+      <li class="tile">
+        <span class="tile-icon">{% icon t.icon %}</span>
+        <h3>{{ t.title }}</h3>
+        <p>{{ t.text | md | safe }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="more"><a href="/about-rolfing/">More about Rolfing {% icon "arrow" %}</a></p>
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="session-title">
+  <div class="wrap">
+    <h2 id="session-title" class="section-title">{{ h.sessionTitle }}</h2>
+    <p class="section-intro">{{ h.sessionIntro | md | safe }}</p>
+    <ol class="steps">
+      {%- for s in h.steps %}
+      <li class="step">
+        <span class="step-num" aria-hidden="true">{{ loop.index | pad }}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text | md | safe }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="quote-band" aria-label="On Rolfing">
+  <div class="wrap">
+    <blockquote>
+      <p>{{ h.quote }}</p>
+      <footer>{{ b.practitioner }}</footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="services-title">
+  <div class="wrap">
+    <h2 id="services-title" class="section-title">Sessions and prices</h2>
+    {% include "services.njk" %}
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="meet-title">
+  <div class="wrap meet">
+    <figure class="meet-photo">
+      <img src="{{ site.bio.photo }}" alt="{{ site.bio.photoAlt }}" width="1157" height="1165" loading="lazy">
+      <figcaption class="credit">{{ site.bio.photoCredit }}</figcaption>
+    </figure>
+    <div class="meet-text">
+      <p class="eyebrow">Your practitioner</p>
+      <h2 id="meet-title">{{ site.bio.title }}</h2>
+      <p class="lead">{{ site.bio.short | md | safe }}</p>
+      <p><a class="btn ghost" href="/bio/"><span>Read Phoenix’s story</span>{% icon "arrow" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <h2 id="faq-title" class="section-title">Questions people ask</h2>
+    {% set questions = site.faq.slice(0, 4) %}
+    {% include "faq-list.njk" %}
+    <p class="more"><a href="/faq/">All questions {% icon "arrow" %}</a></p>
+  </div>
+</section>
+
+{% include "contact-band.njk" %}

@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /contact/
+title: Contact
+description: Book a Rolfing or Somatic Experiencing session with Phoenix Harlan in Anchorage, Alaska.
+---
+{%- set b = site.business -%}
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="eyebrow">Book a session</p>
+    <h1>{{ site.contact.title }}</h1>
+    <p class="lead">{{ site.contact.intro | md | safe }}</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <ul class="contact-list big">
+      <li><a href="{{ b.phone | tel }}"><span class="tile-icon">{% icon "phone" %}</span><span><strong>Call</strong>{{ b.phone }}</span></a></li>
+      <li><a href="mailto:{{ b.email }}"><span class="tile-icon">{% icon "mail" %}</span><span><strong>Email</strong>{{ b.email }}</span></a></li>
+      <li><a href="{{ b | mapLink }}"><span class="tile-icon">{% icon "pin" %}</span><span><strong>Visit</strong>{{ b.street }}, {{ b.city }}, {{ b.state }} {{ b.zip }}</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="prices-title">
+  <div class="wrap">
+    <h2 id="prices-title" class="section-title">Sessions and prices</h2>
+    {% include "services.njk" %}
+  </div>
+</section>
