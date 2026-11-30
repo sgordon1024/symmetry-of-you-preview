@@ -1,0 +1,223 @@
+{
+  "sample": true,
+  "officialSite": "https://thesymmetryofyou.com",
+
+  "business": {
+    "name": "The Symmetry of You",
+    "kind": "Rolfing Structural Integration",
+    "practitioner": "Phoenix Harlan",
+    "phone": "(907) 244-1263",
+    "email": "thesymmetryofyou@gmail.com",
+    "street": "600 W 19th Ave",
+    "city": "Anchorage",
+    "state": "AK",
+    "zip": "99503",
+    "description": "Rolfing Structural Integration and Somatic Experiencing with Phoenix Harlan in Anchorage, Alaska."
+  },
+
+  "home": {
+    "eyebrow": "Rolfing in Anchorage, Alaska",
+    "headline": "Release tension. Know pain-free movement.",
+    "intro": "If you’re experiencing aches, pains or are recovering from an accident, Rolf Structural Integration may be just what your body needs to help release tension and know pain-free movement. Please explore, and reach out with any questions.",
+    "benefitsTitle": "What people notice after Rolfing",
+    "benefits": [
+      { "icon": "move", "title": "Ease of movement", "text": "More freedom and ease in the way you move." },
+      { "icon": "posture", "title": "Better posture", "text": "A body that stands taller with less effort." },
+      { "icon": "relief", "title": "Relief from pain", "text": "Relief from chronic pain, like sciatica, back, neck or headache pain." },
+      { "icon": "breath", "title": "Fuller breathing", "text": "More room to breathe, all the way down." },
+      { "icon": "energy", "title": "More energy", "text": "More energy and emotional steadiness." },
+      { "icon": "aware", "title": "Awareness", "text": "A clearer sense of your patterns and of yourself in the world." }
+    ],
+    "sessionTitle": "What a session is like",
+    "sessionIntro": "Every session is different, and every series is designed for each individual.",
+    "steps": [
+      { "title": "Your story", "text": "We talk about your history: accidents, traumas, surgeries or health issues." },
+      { "title": "How you stand", "text": "We look at your structure: how you stand, breathe and walk, and where there’s pain or limited range of motion." },
+      { "title": "Hands-on work", "text": "Gentle, firm work on the connective tissue. You may be asked to stand partway through to see how things are progressing." },
+      { "title": "A fresh look", "text": "We look at your movement and structure again, to see what changed." }
+    ],
+    "quote": "It is like sculpting. It requires patience and listening on the part of both the practitioner and the client. It is profound, yet gentle. This is the beauty of Rolfing."
+  },
+
+  "services": [
+    {
+      "name": "Rolfing session",
+      "length": "60 to 75 minutes",
+      "price": "$150",
+      "per": "single session",
+      "text": "One session to work toward a specific goal."
+    },
+    {
+      "name": "Rolfing Ten-Series",
+      "length": "10 sessions, about two weeks apart",
+      "price": "$1,400",
+      "per": "10-session series",
+      "text": "The full series, designed around your body.",
+      "featured": true
+    },
+    {
+      "name": "Somatic Experiencing",
+      "length": "45 to 60 minutes",
+      "price": "$60",
+      "per": "single session",
+      "text": "Gentle work with the nervous system and how the body holds stress and trauma."
+    }
+  ],
+  "pricingNote": "I believe health care is a right and not a privilege. Financial assistance is available for those who need it.",
+  "paymentNote": "Rolfing can be paid for by most health savings and flex spending accounts.",
+
+  "aboutRolfing": {
+    "title": "About Rolfing",
+    "lead": "Rolfing® Structural Integration is a form of deep connective tissue manipulation done in a series of approximately 10 sessions. Each session has a specific goal and builds upon the previous session.",
+    "paragraphs": [
+      "The series is designed to address the body as a whole and help support it in the gravitational field.",
+      "In a typical session, you will be asked about your history (i.e. accidents, traumas, surgeries or health issues). Then, we look at your structure, how you stand, breathe, walk, and if there is pain or limited range of motion. After the hands-on soft tissue work, we evaluate movement and structure again. You may be asked to stand in the middle of the session to see how things are progressing. Every session is different and every series is designed for each individual.",
+      "It is like sculpting. It requires patience and listening on the part of both the practitioner and the client. It is a flow. It is movement and breath. It is profound, yet gentle. It is opening and letting go. This is the beauty of Rolfing."
+    ],
+    "benefitsTitle": "What people have experienced",
+    "benefits": [
+      "Freedom and ease of movement",
+      "Better posture",
+      "Increased energy",
+      "Relief of chronic pain",
+      "An improved sense of themselves in the world",
+      "Heightened awareness of their patterns",
+      "Increased breathing capability",
+      "Emotional stability",
+      "Improved digestion",
+      "An end to issues such as sciatica, back, neck or headache pain"
+    ]
+  },
+
+  "tenSeries": {
+    "title": "The Ten-Series",
+    "lead": "The hallmark of Rolfing Structural Integration is a standardized “recipe” known as the Ten-Series, the goal of which is to systematically balance and optimize both the structure (shape) and function (movement) of the entire body over the course of ten Rolfing sessions.",
+    "paragraphs": [
+      "Depending on individual needs this protocol may not be for everyone. Reach out to discuss your physical goals and together we can come up with a treatment plan.",
+      "Each session focuses on freeing restrictions or holdings trapped in a particular region of the body. A practitioner also maintains a holistic view of the client’s entire system during each session, thus ensuring the transformational process evolves in a comfortable and harmonious way."
+    ],
+    "units": [
+      {
+        "sessions": "Sessions 1 to 3",
+        "name": "Sleeve",
+        "summary": "Loosen and balance the surface layers of connective tissue.",
+        "details": [
+          "The first session is devoted to enhancing the quality of breath with work on the arms, ribcage and diaphragm. Opening is also started along the upper leg, hamstrings, neck and spine.",
+          "The second session helps give the body a stable foundation by balancing the foot and muscles of the lower leg.",
+          "The third session typically involves a “side view” for an understanding of how the head, shoulder girdle, and hips are positionally related to one another when standing under the influence of gravity. Then, the body is addressed within the context of this new vision."
+        ]
+      },
+      {
+        "sessions": "Sessions 4 to 7",
+        "name": "Core",
+        "summary": "The terrain between the bottom of the pelvis and the top of the head, plus the deep tissue of the legs.",
+        "details": [
+          "Session four begins this journey. Its territory extends from the inside arch of the foot and up the leg, to the bottom of the pelvis.",
+          "The fifth session is concerned with balancing surface and deep abdominal muscles to the curve of the back.",
+          "Session six seeks to enlist more support and movement from the legs, pelvis and lower back, while the seventh session turns its sole attention to the neck and head."
+        ]
+      },
+      {
+        "sessions": "Sessions 8 to 10",
+        "name": "Integration",
+        "summary": "Blend the changes into smooth movement and natural coordination.",
+        "details": [
+          "Sessions 8 to 10 provide an opportunity for the practitioner to blend previously established advancements, and ones yet to be made, into the body in a way that encourages smooth movement and natural coordination.",
+          "During sessions eight and nine, the practitioner determines how best to achieve this integration, as the protocol is unique for each individual.",
+          "The tenth and final session is also one of integration, but more importantly, serves to inspire a sense of order and balance. Once completed, the wisdom of the Ten-Series will drive and support the body with health for years to come."
+        ]
+      }
+    ],
+    "credit": "Courtesy of the Rolf Institute of Structural Integration, rolf.org",
+    "afterTitle": "What’s next, after the Ten-Series",
+    "afterLead": "The Ten-Series is designed to leave your structure at a balanced place. Some clients will need or want to continue after the completion of the Ten-Series, and others will not need to.",
+    "after": [
+      "Some clients use Rolfing to ease muscle soreness and promote relaxation instead of massage. Many find enormous benefits with a monthly maintenance program.",
+      "Some need to continue with an Advanced Series, due to their performance levels or physical stresses.",
+      "Some only complete part of the Ten-Series, such as the surface layers (sessions 1 to 3).",
+      "Some have specific needs or goals, and a modified mini-series addresses only those.",
+      "Some take a break for several months or years, then receive another Ten-Series.",
+      "Some come in for regular tune-ups. This is more common among athletes, runners, dancers, adults with scoliosis and heavy computer and tech users.",
+      "Some take a break for several months, then come back for a post-series of three to five sessions focused on specific goals.",
+      "Some call when they experience additional injuries, accidents, after childbirth, during life-changing events or when “something feels amiss.”",
+      "Some benefit from an exercise program after the series.",
+      "And others, having good results, may never feel the need for another session."
+    ]
+  },
+
+  "faq": [
+    {
+      "q": "Who could benefit from Rolfing?",
+      "a": [
+        "Rolfing is for a variety of people!",
+        "Those seeking relief from pain and tension. Folks recovered from surgery who would like help managing scar tissue and increasing their range of motion. Others are curious about how their daily habits and long-term movement patterns affect their structure."
+      ]
+    },
+    {
+      "q": "Do I have to go through the 10 series?",
+      "a": ["No, everyone’s physical goals are different. Some may only need one session to get the change they’re looking for. We’ll discuss your body’s needs and come up with a plan together."]
+    },
+    {
+      "q": "What should I wear to a Rolfing session?",
+      "a": ["Comfortable workout clothing."]
+    },
+    {
+      "q": "How many sessions should I come in for?",
+      "a": [
+        "Traditionally, Rolfing is done as a series of 10 sessions spaced two weeks apart to give the body time to integrate each session.",
+        "That being said, everyone’s body and financial situation is different. We will work together to design a program that works best for you."
+      ]
+    },
+    {
+      "q": "Do people experience pain during Rolfing?",
+      "a": ["There is a widespread belief that Rolfing is a painful process. I work with clients in a gentle, yet firm way that can often feel “intense”. If at any point you are feeling discomfort please let me know and I will adjust my pressure so you can continue being fully present in your body."]
+    },
+    {
+      "q": "What is the difference between Rolfing and massage?",
+      "a": ["The focus of Rolf Structural Integration is on balancing the tensions in the connective tissue (or fascia) of the body rather than a conventional massage that relaxes the muscles. Both modalities touch and affect all other structures, though our training and approach is different."]
+    },
+    {
+      "q": "Is Rolfing covered by insurance?",
+      "a": [
+        "Rolfing can be paid for by most health savings and flex spending accounts.",
+        "Rolfing is typically not covered by insurance plans without a recommendation from a doctor."
+      ]
+    },
+    {
+      "q": "How are you involved in the community?",
+      "a": ["I teach myofascial release classes at Auke Bay Yoga, empowering folks to heal themselves, as well as donating 5% of revenue to the Alaska Native Women’s Resource Center."]
+    }
+  ],
+
+  "bio": {
+    "title": "Meet Phoenix",
+    "photo": "/img/phoenix-harlan.jpg",
+    "photoAlt": "Phoenix Harlan smiling outdoors, with green leaves and trees behind her.",
+    "photoCredit": "Photo by Michael Ryan Clark Media",
+    "short": "Phoenix graduated from the Rolf Institute of Structural Integration in 2015. Her work is inspired by a passion to understand how the body responds to physical and emotional trauma.",
+    "paragraphs": [
+      "As a teen I participated in group somatic retreats to practice getting to know my body and its communications. During this time I attended the University of Alaska Anchorage studying anatomy & physiology and psychology. After graduating from the Rolf Institute of Structural Integration in 2015 I continued retreats as one of the in-house bodyworkers.",
+      "My work is inspired by a passion to understand how the body interacts and responds to physical and emotional trauma. I’ve continued exploring the connections between our relationship with self and others, and the natural world through trainings geared towards nerves, biodynamic craniosacral therapy, movement workshops and most recently somatic experiencing therapy.",
+      "In my free time I road trip around the US teaching myofascial release workshops at festivals around the country."
+    ],
+    "training": [
+      "Rolf Institute of Structural Integration, 2015",
+      "Anatomy & physiology and psychology, University of Alaska Anchorage",
+      "Biodynamic craniosacral therapy",
+      "Somatic Experiencing"
+    ]
+  },
+
+  "contact": {
+    "title": "Get in touch",
+    "intro": "Feel free to reach out with any questions. I look forward to hearing from you."
+  },
+
+  "giving": "5% of revenue goes to the Alaska Native Women’s Resource Center.",
+
+  "photos": {
+    "hero": "/img/eucalyptus.jpg",
+    "heroAlt": "Two sprigs of eucalyptus in a clear glass vase against a soft white wall.",
+    "heroCredit": "Stock photo by Tim Chow, Unsplash"
+  }
+}

@@ -1,0 +1,22 @@
+---
+# The old site's page addresses, sent to their new homes, so old links keep working.
+pagination:
+  data: moves
+  size: 1
+  alias: move
+moves:
+  - { from: /welcome/, to: / }
+  - { from: /about-rolfing-1/, to: /about-rolfing/ }
+  - { from: /new-page/, to: /ten-series/ }
+permalink: "{{ move.from }}"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ move.to | htmlBaseUrl }}">
+<link rel="canonical" href="{{ move.to }}">
+<p>This page moved. <a href="{{ move.to }}">Go to the new page</a>.</p>
+</html>

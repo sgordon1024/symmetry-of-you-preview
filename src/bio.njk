@@ -1,0 +1,38 @@
+---
+layout: base.njk
+permalink: /bio/
+title: Meet Phoenix
+description: Phoenix Harlan, Rolfer and Somatic Experiencing practitioner in Anchorage, Alaska.
+---
+{%- set bio = site.bio -%}
+<section class="page-head">
+  <div class="wrap bio-grid">
+    <figure class="bio-photo arch">
+      <img src="{{ bio.photo }}" alt="{{ bio.photoAlt }}" width="1157" height="1165">
+      <figcaption class="credit">{{ bio.photoCredit }}</figcaption>
+    </figure>
+    <div class="bio-text">
+      <p class="eyebrow">{{ site.business.practitioner }}</p>
+      <h1>{{ bio.title }}</h1>
+      <div class="prose">
+        {%- for p in bio.paragraphs %}
+        <p>{{ p | md | safe }}</p>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="training-title">
+  <div class="wrap narrow">
+    <h2 id="training-title" class="section-title">Training</h2>
+    <ul class="leaf-list">
+      {%- for item in bio.training %}
+      <li>{% icon "leaf" %}<span>{{ item | md | safe }}</span></li>
+      {%- endfor %}
+    </ul>
+    <p class="note">{% icon "heart" %}<span>{{ site.giving | md | safe }}</span></p>
+  </div>
+</section>
+
+{% include "contact-band.njk" %}

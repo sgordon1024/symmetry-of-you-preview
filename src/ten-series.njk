@@ -1,0 +1,70 @@
+---
+layout: base.njk
+permalink: /ten-series/
+title: The Ten-Series
+description: How the Rolfing Ten-Series works, session by session, and what comes after it.
+---
+{%- set t = site.tenSeries -%}
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="eyebrow">Ten sessions, about two weeks apart</p>
+    <h1>{{ t.title }}</h1>
+    <p class="lead">{{ t.lead | md | safe }}</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow prose">
+    {%- for p in t.paragraphs %}
+    <p>{{ p | md | safe }}</p>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section wash" aria-labelledby="units-title">
+  <div class="wrap">
+    <h2 id="units-title" class="section-title">Three parts</h2>
+    {#- The ten sessions as dots, grouped into the three parts. #}
+    <div class="series-bar" aria-hidden="true">
+      {%- for u in t.units %}
+      <div class="series-group g{{ loop.index }}">
+        {%- for n in u.sessions | sessionNumbers %}<span class="dot">{{ n }}</span>{% endfor %}
+      </div>
+      {%- endfor %}
+    </div>
+    <ol class="units">
+      {%- for u in t.units %}
+      <li class="unit g{{ loop.index }}">
+        <p class="unit-sessions"><span class="unit-dot" aria-hidden="true"></span>{{ u.sessions }}</p>
+        <h3>{{ u.name }}</h3>
+        <p class="unit-summary">{{ u.summary | md | safe }}</p>
+        {%- for d in u.details %}
+        <p>{{ d | md | safe }}</p>
+        {%- endfor %}
+      </li>
+      {%- endfor %}
+    </ol>
+    <p class="credit-line">{{ t.credit | md | safe }}</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="after-title">
+  <div class="wrap narrow">
+    <h2 id="after-title" class="section-title">{{ t.afterTitle }}</h2>
+    <p class="lead">{{ t.afterLead | md | safe }}</p>
+    <ul class="leaf-list">
+      {%- for item in t.after %}
+      <li>{% icon "leaf" %}<span>{{ item | md | safe }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <h2 class="section-title">Sessions and prices</h2>
+    {% include "services.njk" %}
+  </div>
+</section>
+
+{% include "contact-band.njk" %}

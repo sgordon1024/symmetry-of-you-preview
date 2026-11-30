@@ -1,0 +1,99 @@
+{%- set b = site.business -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if title %}{{ title }} · {% endif %}{{ b.name }} Rolfing</title>
+<meta name="description" content="{{ description or b.description }}">
+{% if site.sample %}<meta name="robots" content="noindex">{% endif %}
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111a17" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ b.name }} Rolfing">
+<meta property="og:description" content="{{ description or b.description }}">
+<meta property="og:image" content="/img/eucalyptus.jpg">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": {{ (b.name + " Rolfing") | dump | safe }},
+  "description": {{ b.description | dump | safe }},
+  "telephone": {{ b.phone | dump | safe }},
+  "email": {{ b.email | dump | safe }},
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ b.street | dump | safe }},
+    "addressLocality": {{ b.city | dump | safe }},
+    "addressRegion": {{ b.state | dump | safe }},
+    "postalCode": {{ b.zip | dump | safe }},
+    "addressCountry": "US"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if site.sample %}
+<p class="sample-bar">A preview of a new design, not the official site yet. <a href="{{ site.officialSite }}">Visit the current site</a></p>
+{% endif %}
+<header class="top" data-menu>
+  <div class="wrap top-inner">
+    <a class="brand" href="/" aria-label="{{ b.name }}, home">
+      {% mark %}
+      <span class="brand-text"><span class="brand-name">{{ b.name }}</span><span class="brand-sub">Rolfing · {{ b.city }}</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-open">{% icon "menu" %}</span><span class="menu-close">{% icon "close" %}</span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="nav">
+        {%- for item in [["/about-rolfing/", "About Rolfing"], ["/ten-series/", "Ten-Series"], ["/faq/", "FAQ"], ["/bio/", "Meet Phoenix"], ["/contact/", "Contact"]] %}
+        <li><a href="{{ item[0] }}"{% if page.url == item[0] %} aria-current="page"{% endif %}>{{ item[1] }}</a></li>
+        {%- endfor %}
+      </ul>
+      <a class="btn small nav-call" href="{{ b.phone | tel }}">{% icon "phone" %}<span>Call to book</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/" aria-label="{{ b.name }}, home">
+        {% mark %}
+        <span class="brand-text"><span class="brand-name">{{ b.name }}</span><span class="brand-sub">{{ b.kind }}</span></span>
+      </a>
+      <p class="foot-give">{% icon "heart" %}<span>{{ site.giving | md | safe }}</span></p>
+    </div>
+    <ul class="foot-contact">
+      <li><a href="{{ b.phone | tel }}">{% icon "phone" %}<span>{{ b.phone }}</span></a></li>
+      <li><a href="mailto:{{ b.email }}">{% icon "mail" %}<span>{{ b.email }}</span></a></li>
+      <li><a href="{{ b | mapLink }}">{% icon "pin" %}<span>{{ b.street }}<br>{{ b.city }}, {{ b.state }} {{ b.zip }}</span></a></li>
+    </ul>
+    <ul class="foot-links">
+      <li><a href="/about-rolfing/">About Rolfing</a></li>
+      <li><a href="/ten-series/">Ten-Series</a></li>
+      <li><a href="/faq/">FAQ</a></li>
+      <li><a href="/bio/">Meet Phoenix</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot-small">
+    <p>© {% year %} {{ b.name }}. Rolfing® is a service mark of the Dr. Ida Rolf Institute.</p>
+    {% if site.sample %}<p>This is a design preview. The official site is <a href="{{ site.officialSite }}">{{ site.officialSite | replace("https://", "") }}</a>.</p>{% endif %}
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

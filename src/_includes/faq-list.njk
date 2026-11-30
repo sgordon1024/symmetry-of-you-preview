@@ -1,0 +1,12 @@
+<div class="faq">
+  {%- for item in questions %}
+  <details class="faq-item">
+    <summary><h3>{{ item.q }}</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+    <div class="faq-answer">
+      {%- for p in item.a %}
+      <p>{{ p | md | safe }}</p>
+      {%- endfor %}
+    </div>
+  </details>
+  {%- endfor %}
+</div>

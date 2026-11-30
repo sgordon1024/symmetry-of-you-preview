@@ -1,0 +1,20 @@
+{
+  "name": "symmetry-of-you-preview",
+  "private": true,
+  "description": "A redesign preview for The Symmetry of You Rolfing that Phoenix can update through any AI assistant.",
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "check": "node tools/check.mjs && eleventy --quiet && node tools/links.mjs",
+    "photos": "node tools/photos.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "markdown-it": "14.3.3",
+    "sharp": "0.35.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
