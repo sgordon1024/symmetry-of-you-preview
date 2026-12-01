@@ -20,10 +20,25 @@ export default function (eleventyConfig) {
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${b.street}, ${b.city}, ${b.state} ${b.zip}`)}`);
   eleventyConfig.addFilter("pad", (n) => String(n).padStart(2, "0"));
   // Keeps words like "pain-free" on one line in big headings. Returns safe HTML.
-  eleventyConfig.addFilter("keepTogether", (text) =>
+  const keepTogether = (text) =>
     String(text ?? "")
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
-      .replace(/[\p{L}\d’']+(?:-[\p{L}\d’']+)+/gu, (w) => `<span class="nowrap">${w}</span>`));
+      .replace(/[\p{L}\d’']+(?:-[\p{L}\d’']+)+/gu, (w) => `<span class="nowrap">${w}</span>`);
+  eleventyConfig.addFilter("keepTogether", keepTogether);
+  // A headline with one line per sentence, the last one set in clay italics:
+  // "Release tension. Know pain-free movement." Returns safe HTML.
+  eleventyConfig.addFilter("headline", (text) => {
+    const lines = String(text ?? "").trim().split(/(?<=[.!?])\s+/).filter(Boolean);
+    return lines
+      .map((line, i) => (i === lines.length - 1 && lines.length > 1 ? `<em>${keepTogether(line)}</em>` : keepTogether(line)))
+      .map((line) => `<span class="line">${line}</span>`)
+      .join(" ");
+  });
+  // "Sessions 4 to 7" → "04–07"
+  eleventyConfig.addFilter("sessionRange", (text) => {
+    const nums = String(text).match(/\d+/g) || [];
+    return nums.map((n) => n.padStart(2, "0")).join("–");
+  });
   // "Sessions 4 to 7" → [4, 5, 6, 7]
   eleventyConfig.addFilter("sessionNumbers", (text) => {
     const [from, to = from] = String(text).match(/\d+/g)?.map(Number) || [];

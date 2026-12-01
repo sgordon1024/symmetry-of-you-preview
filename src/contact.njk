@@ -6,26 +6,27 @@ description: Book a Rolfing or Somatic Experiencing session with Phoenix Harlan 
 ---
 {%- set b = site.business -%}
 <section class="page-head">
-  <div class="wrap narrow">
-    <p class="eyebrow">Book a session</p>
-    <h1>{{ site.contact.title }}</h1>
-    <p class="lead">{{ site.contact.intro | md | safe }}</p>
+  <div class="wrap split">
+    <div class="split-head">
+      <p class="eyebrow">Book a session</p>
+      <h1>{{ site.contact.title | keepTogether | safe }}</h1>
+    </div>
+    <div>
+      <p class="lead">{{ site.contact.intro | md | safe }}</p>
+      <p class="signoff">{{ b.practitioner }}</p>
+    </div>
   </div>
-</section>
-
-<section class="section tight">
-  <div class="wrap narrow">
-    <ul class="contact-list big">
-      <li><a href="{{ b.phone | tel }}"><span class="tile-icon">{% icon "phone" %}</span><span><strong>Call</strong>{{ b.phone }}</span></a></li>
-      <li><a href="mailto:{{ b.email }}"><span class="tile-icon">{% icon "mail" %}</span><span><strong>Email</strong>{{ b.email }}</span></a></li>
-      <li><a href="{{ b | mapLink }}"><span class="tile-icon">{% icon "pin" %}</span><span><strong>Visit</strong>{{ b.street }}, {{ b.city }}, {{ b.state }} {{ b.zip }}</span></a></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section wash" aria-labelledby="prices-title">
   <div class="wrap">
-    <h2 id="prices-title" class="section-title">Sessions and prices</h2>
+    {% include "contact-list.njk" %}
+  </div>
+</section>
+
+<section class="section band-warm" aria-labelledby="prices-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Sessions</p>
+      <h2 id="prices-title">Sessions and prices</h2>
+    </div>
     {% include "services.njk" %}
   </div>
 </section>

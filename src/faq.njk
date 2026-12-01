@@ -5,17 +5,16 @@ title: FAQ
 description: Answers to common questions about Rolfing, from what to wear to whether it hurts and how to pay.
 ---
 <section class="page-head">
-  <div class="wrap narrow">
-    <p class="eyebrow">Good to know</p>
-    <h1>Frequently asked questions</h1>
-    <p class="lead">Something else on your mind? <a href="/contact/">Reach out</a>. Phoenix is happy to talk it through.</p>
-  </div>
-</section>
-
-<section class="section tight">
-  <div class="wrap narrow">
-    {% set questions = site.faq %}
-    {% include "faq-list.njk" %}
+  <div class="wrap split">
+    <div class="split-head sticky">
+      <p class="eyebrow">Good to know</p>
+      <h1>Frequently asked questions</h1>
+      <p class="split-intro">Something else on your mind? <a href="/contact/">Reach out</a>. Phoenix is happy to talk it through.</p>
+    </div>
+    <div>
+      {% set questions = site.faq %}
+      {% include "faq-list.njk" %}
+    </div>
   </div>
 </section>
 

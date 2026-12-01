@@ -1,0 +1,15 @@
+{%- set b = site.business -%}
+<ul class="contact-list">
+  <li>
+    <p class="label">{% icon "phone" %}<span>Call</span></p>
+    <a class="contact-value" href="{{ b.phone | tel }}">{{ b.phone }}</a>
+  </li>
+  <li>
+    <p class="label">{% icon "mail" %}<span>Email</span></p>
+    <a class="contact-value" href="mailto:{{ b.email }}">{{ b.email }}</a>
+  </li>
+  <li>
+    <p class="label">{% icon "pin" %}<span>Visit</span></p>
+    <a class="contact-value" href="{{ b | mapLink }}">{{ b.street }}<br>{{ b.city }}, {{ b.state }} {{ b.zip }}</a>
+  </li>
+</ul>

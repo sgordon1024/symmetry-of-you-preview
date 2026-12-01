@@ -1,10 +1,12 @@
 <ul class="services">
   {%- for s in site.services %}
   <li class="service{% if s.featured %} featured{% endif %}">
-    <h3>{{ s.name }}</h3>
-    <p class="service-length">{% icon "clock" %}<span>{{ s.length }}</span></p>
+    <div class="service-top">
+      <h3>{{ s.name | keepTogether | safe }}</h3>
+      <p class="service-length">{{ s.length }}</p>
+    </div>
     <p class="service-text">{{ s.text | md | safe }}</p>
-    <p class="price"><span class="amount">{{ s.price }}</span> <span class="per">{{ s.per }}</span></p>
+    <p class="price"><span class="per">{{ s.per }}</span><span class="amount">{{ s.price }}</span></p>
   </li>
   {%- endfor %}
 </ul>
