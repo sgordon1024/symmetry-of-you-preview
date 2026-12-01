@@ -6,41 +6,51 @@ description: How the Rolfing Ten-Series works, session by session, and what come
 ---
 {%- set t = site.tenSeries -%}
 <section class="page-head">
-  <div class="wrap narrow">
-    <p class="eyebrow">Ten sessions, about two weeks apart</p>
-    <h1>{{ t.title }}</h1>
-    <p class="lead">{{ t.lead | md | safe }}</p>
-  </div>
-</section>
-
-<section class="section tight">
-  <div class="wrap narrow prose">
-    {%- for p in t.paragraphs %}
-    <p>{{ p | md | safe }}</p>
-    {%- endfor %}
-  </div>
-</section>
-
-<section class="section wash" aria-labelledby="units-title">
-  <div class="wrap">
-    <h2 id="units-title" class="section-title">Three parts</h2>
-    {#- The ten sessions as dots, grouped into the three parts. #}
-    <div class="series-bar" aria-hidden="true">
-      {%- for u in t.units %}
-      <div class="series-group g{{ loop.index }}">
-        {%- for n in u.sessions | sessionNumbers %}<span class="dot">{{ n }}</span>{% endfor %}
+  <div class="wrap split">
+    <div class="split-head">
+      <p class="eyebrow">Ten sessions, about two weeks apart</p>
+      <h1>{{ t.title | keepTogether | safe }}</h1>
+    </div>
+    <div>
+      <p class="lead">{{ t.lead | md | safe }}</p>
+      <div class="prose">
+        {%- for p in t.paragraphs %}
+        <p>{{ p | md | safe }}</p>
+        {%- endfor %}
       </div>
-      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section band-sage" aria-labelledby="units-title">
+  <div class="wrap">
+    <div class="section-head with-aside">
+      <div>
+        <p class="eyebrow">The series</p>
+        <h2 id="units-title">Three parts</h2>
+      </div>
+      {#- The ten sessions as dots, grouped into the three parts. #}
+      <div class="series-bar" aria-hidden="true">
+        {%- for u in t.units %}
+        <div class="series-group g{{ loop.index }}">
+          {%- for n in u.sessions | sessionNumbers %}<span class="dot">{{ n }}</span>{% endfor %}
+        </div>
+        {%- endfor %}
+      </div>
     </div>
     <ol class="units">
       {%- for u in t.units %}
       <li class="unit g{{ loop.index }}">
-        <p class="unit-sessions"><span class="unit-dot" aria-hidden="true"></span>{{ u.sessions }}</p>
-        <h3>{{ u.name }}</h3>
-        <p class="unit-summary">{{ u.summary | md | safe }}</p>
-        {%- for d in u.details %}
-        <p>{{ d | md | safe }}</p>
-        {%- endfor %}
+        <p class="unit-range"><span class="visually-hidden">{{ u.sessions }}</span><span aria-hidden="true">{{ u.sessions | sessionRange }}</span></p>
+        <div class="unit-head">
+          <h3>{{ u.name | keepTogether | safe }}</h3>
+          <p class="unit-summary">{{ u.summary | md | safe }}</p>
+        </div>
+        <div class="unit-body">
+          {%- for d in u.details %}
+          <p>{{ d | md | safe }}</p>
+          {%- endfor %}
+        </div>
       </li>
       {%- endfor %}
     </ol>
@@ -49,20 +59,28 @@ description: How the Rolfing Ten-Series works, session by session, and what come
 </section>
 
 <section class="section" aria-labelledby="after-title">
-  <div class="wrap narrow">
-    <h2 id="after-title" class="section-title">{{ t.afterTitle }}</h2>
-    <p class="lead">{{ t.afterLead | md | safe }}</p>
-    <ul class="leaf-list">
-      {%- for item in t.after %}
-      <li>{% icon "leaf" %}<span>{{ item | md | safe }}</span></li>
-      {%- endfor %}
-    </ul>
+  <div class="wrap split">
+    <div class="split-head">
+      <p class="eyebrow">After the series</p>
+      <h2 id="after-title">{{ t.afterTitle | keepTogether | safe }}</h2>
+    </div>
+    <div>
+      <p class="lead">{{ t.afterLead | md | safe }}</p>
+      <ul class="leaf-list single">
+        {%- for item in t.after %}
+        <li>{% icon "leaf" %}<span>{{ item | md | safe }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="section tight">
+<section class="section band-warm">
   <div class="wrap">
-    <h2 class="section-title">Sessions and prices</h2>
+    <div class="section-head">
+      <p class="eyebrow">Sessions</p>
+      <h2>Sessions and prices</h2>
+    </div>
     {% include "services.njk" %}
   </div>
 </section>
